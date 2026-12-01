@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>To My Loka ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Welcome Screen -->
+    <div class="cover" id="cover">
+
+        <div class="small-title">A LITTLE WORLD MADE FOR YOU</div>
+
+        <h1>LOKA ❤️</h1>
+
+        <p>في حاجات حلوة كتير لسه عايز أعيشها معاكي...</p>
+
+        <button onclick="openSite()">خشي برجلك اليمين❤️</button>
+
+    </div>
+
+
+    <!-- Main Website -->
+    <main id="content" class="hidden">
+
+        <!-- Love Message -->
+        <section class="message-section">
+
+            <h2 class="section-title">إلى لوكتي.❤️</h2>
+
+            <div class="divider"></div>
+
+            <div class="message">
+                مش عارف أبدأ كلامي منين،
+                بس عارف إن في حاجات مهما حصل
+                مش بتتغير جوايا.
+
+                وجودك في حياتي مش مجرد وقت حلو عدى.
+
+                إنتِ حد أنا لسه عايزه في بكرة،
+                ولسه بتخيل معاه حاجات كتير.
+
+                يمكن بنتخانق، ويمكن مش كل مرة
+                بنعرف نفهم بعض،
+                بس ده مش معناه إن مكانك اتغير.
+
+                لسه بحب ضحكتك،
+                ولسه بحب تفاصيلك،
+                ولسه إنتِ لوكه بتاعتي ❤️
+            </div>
+
+        </section>
+
+
+        <!-- Memories -->
+        <!-- Memories Gallery -->
+        <section class="memories">
+
+            <h2 class="section-title">حكايتنا ❤️</h2>
+
+            <p class="gallery-intro">
+                كل صورة وراها حكاية وتفاصيل محدش غيرنا عارفها، وكل حكاية فيها جزء مني ومنك
+            </p>
+
+            <div class="gallery">
+
+                <div class="photo">
+                    <img src="img/1.jpeg" alt="ذكرياتنا">
+                    <p>لحظات متتنسيش❤️</p>
+                </div>
+
+                <div class="photo">
+                    <img src="img/2.jpeg" alt="ذكرياتنا">
+                    <p>لحظات متتنسيش</p>
+                </div>
+
+                <div class="photo">
+                    <img src="img/4.jpeg" alt="ذكرياتنا">
+                    <p>لحظات متتنسيش</p>
+                </div>
+
+                <div class="photo">
+                    <img src="img/6.jpeg" alt="ذكرياتنا">
+                    <p>أحلى الذكريات</p>
+                </div>
+
+                <div class="photo">
+                    <img src="img/7.jpeg" alt="ذكرياتنا">
+                    <p>لحظات متتنسيش</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Our Videos -->
+        <section class="videos">
+
+            <h2 class="section-title">لحظات من حكايتنا 🎬</h2>
+
+            <div class="video-box">
+
+                <video controls playsinline>
+                    <source src="img/3.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+            <div class="video-box">
+
+                <video controls playsinline>
+                    <source src="img/5.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+        </section>
+
+        <!-- Final Message -->
+        <section class="final">
+    <div class="final-heart">❤️</div>
+
+    <h2>لسه في حاجة عايز أقولها ليكي...</h2>
+
+    <p>اضغطي هنا يا لوكه ❤️</p>
+
+    <button id="surpriseButton">
+        افتحي المفاجأة ❤️
+    </button>
+
+    <div id="surpriseMessage" class="surprise-message">
+        <h2>يا ملك ❤️</h2>
+
+        <p>
+            مهما حصل بينا، ومهما اختلفنا،
+            إنتي لسه البنت اللي قلبي اختارها.
+            <br><br>
+            أنا مش عايز حكايتنا تقف عند خلاف،
+            أنا عايز نكمل ونعيش ذكريات أحلى من كل اللي فات.
+            <br><br>
+            بحبك يا لوكه ❤️
+        </p>
+    </div>
+</section>
+    <!-- Image Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-lightbox" id="closeLightbox">×</button>
+
+        <button class="lightbox-arrow prev" id="prevImage">❮</button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Memory" id="lightboxImage">
+            <p id="lightboxCaption"></p>
+        </div>
+
+        <button class="lightbox-arrow next" id="nextImage">❯</button>
+
+        <div class="image-counter" id="imageCounter"></div>
+
+    </div>
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
